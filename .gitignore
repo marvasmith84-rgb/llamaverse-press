@@ -1,0 +1,6 @@
+.netlify/
+.env
+.env.*
+private/
+*.zip
+.DS_Store
